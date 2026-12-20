@@ -1,0 +1,14 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "OZP / Sluice Station",
+  "Modules": [
+    { "Name": "homework", "Type": "Runtime", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "MoverExamples", "Enabled": true },
+    { "Name": "NetworkPredictionExtras", "Enabled": true },
+    { "Name": "PCG", "Enabled": true }
+  ]
+}

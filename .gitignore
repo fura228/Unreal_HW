@@ -1,0 +1,32 @@
+# The repository contains source, settings, UE assets and the project manual.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/*.uproject
+!/Config/
+!/Source/
+!/Content/
+!/Plugins/
+
+/Content/**
+!/Content/**/
+!/Content/**/*.uasset
+!/Content/**/*.umap
+/Content/Developers/
+/Content/Collections/
+
+# Unreal, IDE and OS generated files, including inside local plug-ins.
+**/Intermediate/
+**/Binaries/
+**/Saved/
+**/DerivedDataCache/
+**/.vs/
+**/.idea/
+**/*.xcodeproj/
+**/*.xcworkspace/
+**/.DS_Store
+*.user
+*.sln
+*.suo
+*.log
